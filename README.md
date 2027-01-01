@@ -9,8 +9,18 @@ The dictionaries of Look Up in [Recto](https://github.com/Oussamalxrd/recto), an
 | `fr-1.dictionary` | French | [French Wiktionary](https://fr.wiktionary.org/) | 34.1 MB |
 | `de-1.dictionary` | German | [German Wiktionary](https://de.wiktionary.org/) | 29.5 MB |
 | `es-1.dictionary` | Spanish | [Spanish Wiktionary](https://es.wiktionary.org/), some entries from the [English](https://en.wiktionary.org/) one | 13.5 MB |
+| `en-ar-1.dictionary` | English, explained in Arabic | [English Wiktionary](https://en.wiktionary.org/), its tables of translations; words and forms from the English one | 1.2 MB |
+| `en-fr-1.dictionary` | English, explained in French | [French Wiktionary](https://fr.wiktionary.org/); words and forms from the English one | 4.4 MB |
+| `en-de-1.dictionary` | English, explained in German | [German Wiktionary](https://de.wiktionary.org/); words and forms from the English one | 2.8 MB |
+| `ar-fr-1.dictionary` | Arabic, explained in French (Beta) | [French Wiktionary](https://fr.wiktionary.org/); words and forms from the English one | 4.3 MB |
+| `fr-en-1.dictionary` | French, explained in English | [English Wiktionary](https://en.wiktionary.org/); words and forms from the French one | 5.5 MB |
+| `fr-ar-1.dictionary` | French, explained in Arabic | [English Wiktionary](https://en.wiktionary.org/), its tables of translations; words and forms from the French one | 2.0 MB |
+| `fr-de-1.dictionary` | French, explained in German | [German Wiktionary](https://de.wiktionary.org/); words and forms from the French one | 2.4 MB |
+| `de-en-1.dictionary` | German, explained in English | [English Wiktionary](https://en.wiktionary.org/); words and forms from the German one | 7.9 MB |
+| `de-ar-1.dictionary` | German, explained in Arabic | [English Wiktionary](https://en.wiktionary.org/), its tables of translations; words and forms from the German one | 3.0 MB |
+| `de-fr-1.dictionary` | German, explained in French | [French Wiktionary](https://fr.wiktionary.org/); words and forms from the German one | 6.4 MB |
 
-The number in a name is the version of the file. A published file is never changed or removed, because older versions of Recto still ask for it. A new one gets the next number.
+A name with two languages, such as `de-en`, is a dictionary that explains the first one in the second. The number in a name is the version of the file. A published file is never changed or removed, because older versions of Recto still ask for it. A new one gets the next number.
 
 ## Source and licence
 
